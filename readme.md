@@ -1,7 +1,7 @@
 sudo yum update -y          # Amazon Linux
 sudo yum install git python3 -y
 
-
+#create directory
 sudo mkdir -p /var/www/python-app
 sudo chown ec2-user:ec2-user /var/www/python-app
 
